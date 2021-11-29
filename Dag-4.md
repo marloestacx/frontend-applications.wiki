@@ -66,36 +66,8 @@ function BubbleChart({ data }) {
       })
       .style("fill-opacity", 0.8)
       .attr("stroke", "#69a2b2")
-      .style("stroke-width", 4)
-
-      // Hover show song titel
-      .on("mouseover", function(d, data) {	
-        d3.select(this).transition()
-          .duration('50')
-          .attr('opacity', '.85');
-        div.transition()		
-            .duration(200)		
-            .style("opacity", .9);
-        // div.html(data.name)
-        //     .style("left", (d.pageX) + "px")		
-        //     .style("top", (d.pageY - 28) + "px")
-            
-          d3.select('#toolTip')
-        // take position of mouse for position of tooltip
-        .style('left', d.pageX + 'px')
-        .style('top', d.pageY + 'px')
-        d3.select('#type').text(data.name);
-        })	
-        //Change opacity bubble when mouse is on				
-      .on("mouseout", function(d) {	
-        d3.select(this).transition()
-          .duration('50')
-          .attr('opacity', '1');
-            
-          div.transition()		
-              .duration(500)		
-              .style("opacity", 0);	
-    });
+      .style("stroke-width", 4);
+}
 
   // circle.update;
   // //Remove unneeded circles
