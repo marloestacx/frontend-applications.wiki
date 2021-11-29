@@ -28,3 +28,4 @@ Vandaag heb ik een hover aan de bubbels toegevoegd, dit werkte iets anders dan i
               .style("opacity", 0);	
     });
 ```
+
