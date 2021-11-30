@@ -1,5 +1,6 @@
-Barchart demo
-Eigen data aan barchart toegevoegd
+Vandaag heb ik de demo barchart in mijn eigen project gezet, hierna heb ik de data vervangen door mijn eigen data. Dit ging allemaal erg goed en ik hoop morgen te beginnen aan de bubble chart, ik hoop de bubble chart van mijn vorige project hier voor te gebruiken.
+
+Wel heb ik ervoor gekozen om mijn data in een bestandje in het project te zetten in plaats van deze vanuit een API te laden omdat dit telkens erg lang duurde. 
 
 ```js
 import useD3 from "../hooks/useD3";
@@ -90,3 +91,13 @@ function BarChart({ data }) {
 export default BarChart;
 
 ```
+
+## Samenvatting
+
+### Wat heb ik vandaag gedaan?
+
+Een barchart in React
+
+### Wat ga ik morgen doen?
+
+Een bubble chart in React
