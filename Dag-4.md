@@ -1,5 +1,4 @@
-Bubble chart in react 
-Hover toegevoegd
+Vandaag heb ik de bubble chart uit het vorige project in dit project toegevoegd. Het aanmaken van de SVG werkt in React iets anders maar tot nu toe ziet het er goed uit. Alleen de hover waarbij je de naam van de albums ziet werkte niet dus hier ga ik morgen mee verder.
 
 ```js
 
@@ -69,10 +68,6 @@ function BubbleChart({ data }) {
       .style("stroke-width", 4);
 }
 
-  // circle.update;
-  // //Remove unneeded circles
-  // circle.exit().remove();
-
   // Features of the forces applied to the nodes:
   var simulation = d3.forceSimulation()
   // Attraction to the center of the svg area
@@ -105,3 +100,13 @@ function BubbleChart({ data }) {
 export default BubbleChart;
 
 ```
+
+## Samenvatting
+
+### Wat heb ik vandaag gedaan?
+
+Bubble chart toegevoegd
+
+### Wat ga ik morgen doen?
+
+De hover toevoegen
