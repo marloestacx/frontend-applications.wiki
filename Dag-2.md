@@ -8,3 +8,5 @@ React aan het project toegevoegd
 
 ### Wat ga ik morgen doen?
 
+Verder met React
+
