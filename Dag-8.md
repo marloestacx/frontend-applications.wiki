@@ -1,8 +1,8 @@
 Vandaag heb ik de filter functie die ik ook in het vorige project had toegevoegd aan dit project. In mijn oude project gebruikte ik update en exit.remove alleen dit werkte niet in mijn nieuwe project. Hierdoor verwijder ik nu standaard de oude svg voordat er een nieuwe wordt aangemaakt. 
 
 ```js
-      //remove old svg
-      svg.selectAll("*").remove();
+//remove old svg
+svg.selectAll("*").remove();
 ```
 ```js
  //filter
