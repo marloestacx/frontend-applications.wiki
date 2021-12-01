@@ -3,6 +3,17 @@ Vandaag heb ik de demo barchart in mijn eigen project gezet, hierna heb ik de da
 Wel heb ik ervoor gekozen om mijn data in een bestandje in het project te zetten in plaats van deze vanuit een API te laden omdat dit telkens erg lang duurde. 
 
 ```js
+export default function App() {
+  return (
+    <div className="App">
+     <BarChart data={songData} />
+    </div>
+  );
+}
+
+```
+
+```js
 import useD3 from "../hooks/useD3";
 import React from "react";
 import * as d3 from "d3";
