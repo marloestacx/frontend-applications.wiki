@@ -1,0 +1,1 @@
+Het concept voor dit project is om de circkel packer uit mijn vorige project in dit project te gebruiken met React.
