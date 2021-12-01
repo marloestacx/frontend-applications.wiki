@@ -1,10 +1,79 @@
 Vandaag ben ik begonnen met React. Na een uitleg hierover heb ik het zelf in mijn project toegepast. Het installeren in het project verliep goed en het installeren van de packages was simpel. Ook heb ik meteen D3 toegevoegd.
 
+Hierna heb ik de code van mijn vorige project toegevoegd waarbij de data vanuit de API wordt opgehaald.
+
+Fetch.js
+```js
+import useD3 from "../hooks/useD3";
+ import React from "react";
+ import * as d3 from "d3";
+
+
+ let data;
+ let songData = [];
+ let count = 0;
+
+ function Fetch() {
+     return new Promise((resolve) => {
+ function getData(){
+     d3.json("https://genius.p.rapidapi.com/artists/1177/songs?sort=popularity&per_page=50", {
+         "method": "GET",
+         "headers": {
+             "x-rapidapi-host": "genius.p.rapidapi.com",
+             "x-rapidapi-key": "0825494c1bmsh1828917831cd0c7p18e3e7jsn3a9c6a86182c"
+         }
+     }).then((json) => {
+
+       data = json.response.songs;
+       console.log(data)
+         getAlbums(data);
+     })};
+         console.log("test")
+     getData();
+
+     //Get all song data
+ function getAlbums(data){
+ 	data.forEach( function(result, index, array) {
+
+ 		//Get albums from api with url
+ 		d3.json("https://genius.p.rapidapi.com/" + result.api_path, {
+ 			"method": "GET",
+ 			"headers": {
+ 				"x-rapidapi-host": "genius.p.rapidapi.com",
+ 				"x-rapidapi-key": "0825494c1bmsh1828917831cd0c7p18e3e7jsn3a9c6a86182c"
+ 			}
+ 		}).then((json) => {
+       //Replace zero width space
+       let title;
+       title = json.response.song.title.replace(/\u200B/g,'');
+       //Add name, artist, album and views in array
+       songData.push({
+         "name": title,
+         "artist": json.response.song.artist_names,
+         "album": json.response.song.album.name,
+         "views": json.response.song.stats.pageviews
+       })  
+           if(count == array.length - 1){
+             // circlePack(songData);
+             resolve(songData)
+           }
+           console.log(songData)
+           count++
+ 		})
+ 	})  
+ }
+ })
+ }
+
+ export default Fetch;
+
+```
+
 ## Samenvatting
 
 ### Wat heb ik vandaag gedaan?
 
-React aan het project toegevoegd
+React aan het project toegevoegd en data opgehaald vanuit de API
 
 ### Wat ga ik morgen doen?
 
