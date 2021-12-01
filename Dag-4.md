@@ -1,6 +1,21 @@
 Vandaag heb ik de bubble chart uit het vorige project in dit project toegevoegd. Het aanmaken van de SVG werkt in React iets anders maar tot nu toe ziet het er goed uit. Alleen de hover waarbij je de naam van de albums ziet werkte niet dus hier ga ik morgen mee verder.
 
 ```js
+import "./App.css";
+import React from "react";
+import BubbleChart from "./components/BubbleChart";
+import { songData } from "./data";
+
+export default function App() {
+  return (
+    <div className="App">
+      <BubbleChart data={songData} />
+    </div>
+  );
+}
+```
+
+```js
 
 import useD3 from "../hooks/useD3";
 import React from "react";
