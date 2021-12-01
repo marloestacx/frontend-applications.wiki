@@ -1,4 +1,4 @@
-Vandaag heb ik een hover aan de bubbels toegevoegd, dit werkte iets anders dan in het vorige project. De code die ik in het vorige project had gebruikt werkte hier niet waardoor ik heb gezocht naar een andere manier om de album titel te laten zien.
+Vandaag heb ik een hover aan de cirkels toegevoegd, dit werkte iets anders dan in het vorige project. De code die ik in het vorige project had gebruikt werkte hier niet waardoor ik heb gezocht naar een andere manier om de album titel te laten zien.
 
 ```js
 
@@ -28,4 +28,12 @@ Vandaag heb ik een hover aan de bubbels toegevoegd, dit werkte iets anders dan i
               .style("opacity", 0);	
     });
 ```
+## Samenvatting
 
+### Wat heb ik vandaag gedaan?
+
+Hover toegevoegd
+
+### Wat ga ik volgende week doen?
+
+Kleuren pallet toevoegen
