@@ -40,3 +40,13 @@ export default function App() {
   );
 }
 ```
+
+## Samenvatting
+
+### Wat heb ik vandaag gedaan?
+
+Filter en routing toegevoegd
+
+### Wat ga ik morgen doen?
+
+Readme en wiki afmaken
