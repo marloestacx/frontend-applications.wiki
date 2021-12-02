@@ -1,1 +1,1 @@
-Het concept voor dit project is om de circkel packer uit mijn vorige project in dit project te gebruiken met React.
+Het concept voor dit project is om de cirkel packer uit mijn vorige project in dit project te gebruiken met React. De cirkel packer is een grafiek waarin de 50 populairste Taylor Swift nummers te zien zijn. Deze cirkels hebben en kleur die elk voor een album staan. Hoe groter de cirkels zijn des te populairder het nummer is.
