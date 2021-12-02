@@ -51,3 +51,13 @@ Vandaag heb ik de legenda in mijn project gezet, ik wilde het iets anders doen d
 ```
 
 Daarna hebben Roel en ik elkaar feedback gegeven. Een deel hiervan heb ik meteen aangepast zoals het verwijderen van ongebruikte code.
+
+## Samenvatting
+
+### Wat heb ik vandaag gedaan?
+
+Legenda toegevoegd en peerfeedback gegeven
+
+### Wat ga ik morgen doen?
+
+De hover toevoegen
