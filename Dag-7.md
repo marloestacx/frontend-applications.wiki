@@ -60,4 +60,4 @@ Legenda toegevoegd en peerfeedback gegeven
 
 ### Wat ga ik morgen doen?
 
-De hover toevoegen
+Filter toevoegen
