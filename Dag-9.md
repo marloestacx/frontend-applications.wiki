@@ -73,3 +73,9 @@ Vandaag is het de laatste dag om aan het project te werken. Ik heb nog de popula
         .style("font-size", 15)
         .attr("alignment-baseline", "middle");
 ```
+
+## Samenvatting
+
+### Wat heb ik vandaag gedaan?
+
+Wiki en readme afgemaakt en populariteit legenda toegevoegd
